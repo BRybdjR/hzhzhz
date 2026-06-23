@@ -1,0 +1,10 @@
+Bot token missing. Skipping Telegraf bot launch.
+Missing Telegram API credentials for userbot.
+(node:37241) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Server is running on port 3000
+Uncaught Exception: Error: Bot is not running!
+    at Telegraf.stop (/app/node_modules/telegraf/lib/telegraf.js:218:19)
+    at process.<anonymous> (/app/server.js:276:37)
+    at Object.onceWrapper (node:events:634:26)
+    at process.emit (node:events:519:28)
